@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="src/sheetsync/ui/app_icon.png" width="96" alt="SheetSync logo">
+  <img src="src/sheetsync/ui/app_icon.png" width="128" alt="SheetSync logo">
 </p>
 
 <h1 align="center">SheetSync</h1>
@@ -9,8 +9,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Hezi777/SheetSync/releases/latest"><img src="https://img.shields.io/github/v/release/Hezi777/SheetSync?label=release" alt="Latest release"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/Hezi777/SheetSync" alt="MIT license"></a>
+  <img src="https://img.shields.io/badge/platform-Windows-0078D6?style=for-the-badge" alt="platform: Windows">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React">
+  <img src="https://img.shields.io/github/v/release/Hezi777/SheetSync?style=for-the-badge&label=release" alt="Latest release">
+  <img src="https://img.shields.io/github/license/Hezi777/SheetSync?style=for-the-badge" alt="MIT license">
 </p>
 
 <p align="center">
@@ -77,7 +80,15 @@ npm run build
 
 ## Tech stack
 
-Python, PyWebView, watchdog, openpyxl and gspread, with a React and Vite interface. Packaged with PyInstaller and Inno Setup.
+| Layer | Technology |
+|---|---|
+| Desktop shell | PyWebView |
+| Backend | Python 3.11 or later |
+| File watching | watchdog |
+| Excel and Sheets | openpyxl, gspread |
+| Interface | React, Vite |
+| Tray and alerts | pystray, plyer |
+| Packaging | PyInstaller, Inno Setup |
 
 ## Privacy
 
